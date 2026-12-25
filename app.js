@@ -3,7 +3,7 @@
 
   const API_URL = '/api/schedule';
   const CACHE_KEY = 'grs_schedule_cache_v1';
-  const WATCH_PAGE = 'watch.html';
+  const WATCH_PAGE = 'https://fmsports.universaltokenforall.st/watch/watch.html';
   const SITE_ORIGIN = 'https://gvemeredditstreams.xyz';
 
   const SPORTS = [
